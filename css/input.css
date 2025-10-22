@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+.plus-icon {
+    position: absolute;
+    color: #3EE7B5;
+    font-size: 2rem;
+    z-index: 10;
+}
+.bg-gradient-blue {
+    background: linear-gradient(135deg, #E6F2FF 0%, #FFFFFF 100%);
+}
+.btn-primary {
+    @apply bg-gradient-to-r from-blue-500 to-indigo-600 text-white font-medium py-3 px-6 rounded-full shadow-lg hover:to-indigo-400 transition-all duration-300 cursor-pointer;
+}
+.btn-secondary {
+    @apply bg-white text-blue-600 border border-blue-200 font-medium py-3 px-6 rounded-full shadow-md hover:shadow-lg transition-all duration-300 cursor-pointer;
+}
+.service-card {
+    @apply bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300 cursor-pointer;
+}
+.testimonial-card {
+    @apply bg-white rounded-xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300 cursor-pointer;
+}

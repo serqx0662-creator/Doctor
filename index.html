@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <title>Doctor</title>
+</head>
+<body class="font-sans text-gray-800">
+<!-- Header -->
+<header class="bg-white sticky top-0 z-50 shadow-sm">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <div class="flex items-center space-x-1">
+            <img src="./img/brand.svg" alt="logo">
+        </div>
+        <nav class="hidden md:flex space-x-8">
+            <a href="#" class="text-blue-600 hover:text-blue-800 font-medium">Home</a>
+            <a href="#" class="text-gray-600 hover:text-blue-800 font-medium">About</a>
+            <a href="#" class="text-gray-600 hover:text-blue-800 font-medium">Services</a>
+            <a href="#" class="text-gray-600 hover:text-blue-800 font-medium">Contact</a>
+        </nav>
+        <button class="btn-primary flex items-center cursor-pointer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                <path d="M21.5 11.5C21.5034 12.8199 21.1951 14.1219 20.6 15.3C19.8944 16.7117 18.8098 17.8992 17.4674 18.7293C16.1251 19.5594 14.5782 19.9994 13 20C11.6801 20.0034 10.3781 19.6951 9.2 19.1L3.5 21L5.4 15.3C4.80493 14.1219 4.49656 12.8199 4.5 11.5C4.50061 9.92176 4.94061 8.37485 5.77072 7.03255C6.60083 5.69025 7.78825 4.60557 9.2 3.9C10.3781 3.30493 11.6801 2.99656 13 3H13.5C15.5843 3.11499 17.553 3.99476 19.0291 5.47086C20.5052 6.94696 21.385 8.91565 21.5 11V11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <i class="fas fa-comment mr-2"></i>
+            Book Now
+        </button>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative bg-[#F2F7FF] py-16 md:py-24">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 space-y-6">
+                <div class="text-[#00BFA5] font-semibold text-2xl">Dr. Matthew Anderson</div>
+                <h1 class="text-4xl md:text-5xl font-bold text-gray-900 leading-tight max-w-130">
+                    A dedicated doctor you can trust
+                </h1>
+                <p class="text-[#6C87AE] mt-4 max-w-100">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Elementum eget vel, nunc nulla feugiat. Metus ut.
+                </p>
+                <button class="btn-primary flex items-center mt-6 cursor-pointer">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="24" viewBox="0 0 25 24" fill="none">
+                        <path d="M21.5 11.5C21.5034 12.8199 21.1951 14.1219 20.6 15.3C19.8944 16.7117 18.8098 17.8992 17.4674 18.7293C16.1251 19.5594 14.5782 19.9994 13 20C11.6801 20.0034 10.3781 19.6951 9.2 19.1L3.5 21L5.4 15.3C4.80493 14.1219 4.49656 12.8199 4.5 11.5C4.50061 9.92176 4.94061 8.37485 5.77072 7.03255C6.60083 5.69025 7.78825 4.60557 9.2 3.9C10.3781 3.30493 11.6801 2.99656 13 3H13.5C15.5843 3.11499 17.553 3.99476 19.0291 5.47086C20.5052 6.94696 21.385 8.91565 21.5 11V11.5Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <i class="fas fa-comment mr-2"></i>
+                    Book an appointment
+                </button>
+            </div>
+            <div class="md:w-1/2 relative">
+                <img src="./img/plus-img.png" alt="Doctors" class="w-full max-w-max mx-auto">
+            </div>
+        </div>
+        <div class="flex m-auto md:flex-row gap-6 justify-center absolute mt-14 right-70">
+            <div class="bg-blue-500 text-white p-4 rounded-2xl flex items-start space-x-3 max-w-xs">
+                <svg class="m-auto w-14 h-14" xmlns="http://www.w3.org/2000/svg" width="38" height="39" viewBox="0 0 38 39" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.9997 5.24998C11.1296 5.24998 4.74967 11.6299 4.74967 19.5C4.74967 27.37 11.1296 33.75 18.9997 33.75C26.8697 33.75 33.2497 27.37 33.2497 19.5C33.2497 11.6299 26.8697 5.24998 18.9997 5.24998ZM1.58301 19.5C1.58301 9.88102 9.38071 2.08331 18.9997 2.08331C28.6186 2.08331 36.4163 9.88102 36.4163 19.5C36.4163 29.1189 28.6186 36.9166 18.9997 36.9166C9.38071 36.9166 1.58301 29.1189 1.58301 19.5Z" fill="#F8F8F8"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M19.0003 8.41669C19.8748 8.41669 20.5837 9.12557 20.5837 10V18.5215L26.0417 21.2505C26.8239 21.6416 27.1409 22.5926 26.7498 23.3748C26.3588 24.1569 25.4077 24.4739 24.6256 24.0829L18.2922 20.9162C17.7558 20.648 17.417 20.0997 17.417 19.5V10C17.417 9.12557 18.1259 8.41669 19.0003 8.41669Z" fill="#F8F8F8"/>
+                </svg>
+                <i class="fas fa-clock text-2xl"></i>
+                <div>
+                    <h3 class="font-bold">24 hour service</h3>
+                    <p class="text-sm opacity-90">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+            <div class="bg-blue-500 text-white p-4 rounded-2xl flex items-start space-x-3 max-w-xs">
+                <svg class="m-auto w-14 h-14" xmlns="http://www.w3.org/2000/svg" width="38" height="39" viewBox="0 0 38 39" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M24.7994 6.47461C21.9926 5.22393 18.8566 4.9141 15.8592 5.59131C12.8619 6.26852 10.1638 7.8965 8.16723 10.2324C6.1707 12.5684 4.98275 15.4871 4.78057 18.5534C4.57838 21.6196 5.37278 24.6691 7.0453 27.2469C8.71781 29.8248 11.1788 31.793 14.0613 32.8579C16.9438 33.9228 20.0933 34.0274 23.0401 33.1562C25.9869 32.2849 28.5731 30.4844 30.413 28.0232C32.2529 25.562 33.2479 22.572 33.2497 19.4991V18.0433C33.2497 17.1689 33.9586 16.46 34.833 16.46C35.7075 16.46 36.4163 17.1689 36.4163 18.0433V19.5C36.4142 23.2558 35.198 26.9111 32.9493 29.9193C30.7005 32.9274 27.5396 35.128 23.9379 36.1929C20.3363 37.2578 16.4869 37.1299 12.9639 35.8283C9.44085 34.5267 6.43295 32.1212 4.38876 28.9705C2.34458 25.8197 1.37364 22.0926 1.62076 18.345C1.86788 14.5974 3.31981 11.03 5.76001 8.17498C8.20021 5.31995 11.4979 3.33021 15.1614 2.5025C18.8248 1.6748 22.6576 2.05349 26.0883 3.58208C26.887 3.93798 27.246 4.87401 26.8901 5.67276C26.5342 6.47151 25.5982 6.83051 24.7994 6.47461Z" fill="#F8F8F8"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M35.9527 5.71319C36.5713 6.33121 36.5718 7.33372 35.9538 7.95236L20.1205 23.8015C19.8236 24.0987 19.4208 24.2657 19.0007 24.2658C18.5807 24.2659 18.1778 24.0991 17.8807 23.8021L13.1307 19.0521C12.5124 18.4338 12.5124 17.4312 13.1307 16.8129C13.7491 16.1946 14.7516 16.1946 15.3699 16.8129L18.9998 20.4428L33.7135 5.71431C34.3315 5.09567 35.334 5.09517 35.9527 5.71319Z" fill="#F8F8F8"/>
+                </svg>
+                <i class="fas fa-check-circle text-2xl"></i>
+                <div>
+                    <h3 class="font-bold">8 years of experience</h3>
+                    <p class="text-sm opacity-90">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+            <div class="bg-blue-500 text-white p-4 rounded-2xl flex items-start space-x-3 max-w-xs">
+                <svg class="m-auto w-14 h-14" xmlns="http://www.w3.org/2000/svg" width="38" height="39" viewBox="0 0 38 39" fill="none">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M19 2.93438C9.34278 2.93438 2.43438 9.84278 2.43438 19.5C2.43438 29.1572 9.34278 36.0656 19 36.0656C28.6572 36.0656 35.5656 29.1572 35.5656 19.5C35.5656 9.84278 28.6572 2.93438 19 2.93438ZM0.59375 19.5C0.59375 8.82623 8.32623 1.09375 19 1.09375C29.6738 1.09375 37.4062 8.82623 37.4062 19.5C37.4062 30.1738 29.6738 37.9062 19 37.9062C8.32623 37.9062 0.59375 30.1738 0.59375 19.5Z" fill="#F9FBFC" stroke="#F9FBFC"/>
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M17.8073 11.2612C17.5341 11.2798 17.4066 11.313 17.3263 11.3463C16.989 11.4859 16.721 11.7539 16.5813 12.0912C16.5481 12.1715 16.5149 12.299 16.4963 12.5722C16.4771 12.8536 16.4766 13.2179 16.4766 13.7649V15.9488C16.4766 15.9496 16.4785 16.0416 16.4664 16.1315C16.4507 16.2483 16.3986 16.4847 16.1917 16.6917C15.9847 16.8986 15.7483 16.9507 15.6315 16.9664C15.5416 16.9785 15.4497 16.9766 15.4488 16.9766H13.2649C12.7179 16.9766 12.3536 16.9771 12.0722 16.9963C11.799 17.0149 11.6715 17.0481 11.5912 17.0813C11.2539 17.221 10.9859 17.489 10.8463 17.8263C10.813 17.9066 10.7798 18.0341 10.7612 18.3073C10.742 18.5887 10.7415 18.953 10.7415 19.5C10.7415 20.047 10.742 20.4113 10.7612 20.6927C10.7798 20.9659 10.813 21.0934 10.8463 21.1737C10.986 21.511 11.2539 21.779 11.5912 21.9187C11.6715 21.9519 11.799 21.9851 12.0722 22.0037C12.3536 22.0229 12.7179 22.0234 13.2649 22.0234H15.4488C15.4488 22.0234 15.5412 22.0215 15.6315 22.0336C15.7483 22.0493 15.9847 22.1014 16.1917 22.3083C16.3986 22.5153 16.4507 22.7517 16.4664 22.8685C16.4785 22.9588 16.4766 23.0512 16.4766 23.0512V25.2351C16.4766 25.7821 16.4771 26.1464 16.4963 26.4278C16.5149 26.701 16.5481 26.8285 16.5813 26.9088C16.721 27.2461 16.989 27.514 17.3262 27.6537C17.4066 27.687 17.5341 27.7202 17.8073 27.7388C18.0887 27.758 18.453 27.7585 19 27.7585C19.547 27.7585 19.9113 27.758 20.1927 27.7388C20.4659 27.7202 20.5934 27.687 20.6737 27.6537C21.011 27.514 21.279 27.2461 21.4187 26.9088C21.4519 26.8285 21.4851 26.701 21.5037 26.4278C21.5229 26.1464 21.5234 25.7821 21.5234 25.2351V23.0512C21.5234 23.0512 21.5215 22.9588 21.5336 22.8685C21.5493 22.7517 21.6014 22.5153 21.8083 22.3083C22.0153 22.1014 22.2517 22.0493 22.3685 22.0336C22.4588 22.0215 22.5512 22.0234 22.5512 22.0234H24.7351C25.2821 22.0234 25.6464 22.0229 25.9278 22.0037C26.201 21.9851 26.3285 21.9519 26.4088 21.9187C26.7461 21.779 27.014 21.511 27.1537 21.1738C27.187 21.0934 27.2202 20.9659 27.2388 20.6927C27.258 20.4113 27.2585 20.047 27.2585 19.5C27.2585 18.953 27.258 18.5887 27.2388 18.3073C27.2202 18.0341 27.187 17.9066 27.1537 17.8263C27.014 17.489 26.7461 17.221 26.4088 17.0813C26.3285 17.0481 26.201 17.0149 25.9278 16.9963C25.6464 16.9771 25.2821 16.9766 24.7351 16.9766H22.5512C22.5512 16.9766 22.4588 16.9785 22.3685 16.9664C22.2517 16.9507 22.0153 16.8986 21.8083 16.6917C21.6014 16.4847 21.5493 16.2483 21.5336 16.1315C21.5215 16.0412 21.5234 15.9488 21.5234 15.9488V13.7649C21.5234 13.2179 21.5229 12.8536 21.5037 12.5722C21.4851 12.299 21.4519 12.1715 21.4187 12.0912C21.279 11.7539 21.011 11.486 20.6737 11.3463C20.5934 11.313 20.4659 11.2798 20.1927 11.2612C19.9113 11.242 19.547 11.2415 19 11.2415C18.453 11.2415 18.0887 11.242 17.8073 11.2612ZM18.9694 9.40625H19.0306C19.539 9.40624 19.9663 9.40623 20.3177 9.43021C20.6843 9.45522 21.0348 9.50938 21.3761 9.65072C22.163 9.97669 22.7882 10.6019 23.1142 11.3889C23.2555 11.7301 23.3097 12.0806 23.3347 12.4473C23.3587 12.7986 23.3587 13.2259 23.3587 13.7343V15.1413H24.7657C25.2741 15.1413 25.7014 15.1413 26.0527 15.1653C26.4194 15.1903 26.7699 15.2445 27.1111 15.3858C27.8981 15.7118 28.5233 16.337 28.8493 17.1239C28.9906 17.4652 29.0448 17.8157 29.0698 18.1823C29.0938 18.5337 29.0938 18.961 29.0937 19.4694V19.5306C29.0938 20.039 29.0938 20.4663 29.0698 20.8177C29.0448 21.1843 28.9906 21.5348 28.8493 21.8761C28.5233 22.663 27.8981 23.2882 27.1111 23.6142C26.7699 23.7555 26.4194 23.8097 26.0527 23.8347C25.7014 23.8587 25.2741 23.8587 24.7657 23.8587H23.3587V25.2657C23.3587 25.7741 23.3587 26.2014 23.3347 26.5527C23.3097 26.9194 23.2555 27.2699 23.1142 27.6111C22.7882 28.3981 22.163 29.0233 21.3761 29.3493C21.0348 29.4906 20.6843 29.5448 20.3177 29.5698C19.9663 29.5938 19.539 29.5938 19.0306 29.5937H18.9694C18.461 29.5938 18.0337 29.5938 17.6823 29.5698C17.3157 29.5448 16.9652 29.4906 16.6239 29.3493C15.837 29.0233 15.2118 28.3981 14.8858 27.6111C14.7445 27.2699 14.6903 26.9194 14.6653 26.5527C14.6413 26.2014 14.6413 25.7741 14.6413 25.2657V23.8587H13.2343C12.7259 23.8587 12.2986 23.8587 11.9473 23.8347C11.5806 23.8097 11.2301 23.7555 10.8889 23.6142C10.1019 23.2882 9.47669 22.663 9.15072 21.8761C9.00938 21.5348 8.95522 21.1843 8.93021 20.8177C8.90623 20.4663 8.90624 20.039 8.90625 19.5306V19.4694C8.90624 18.961 8.90623 18.5337 8.93021 18.1823C8.95522 17.8157 9.00938 17.4652 9.15072 17.1239C9.47669 16.337 10.1019 15.7118 10.8889 15.3858C11.2301 15.2445 11.5806 15.1903 11.9473 15.1653C12.2986 15.1413 12.7259 15.1413 13.2343 15.1413H14.6413V13.7343C14.6413 13.2259 14.6413 12.7986 14.6653 12.4473C14.6903 12.0806 14.7445 11.7301 14.8858 11.3889C15.2118 10.6019 15.837 9.97669 16.6239 9.65072C16.9652 9.50938 17.3157 9.45522 17.6823 9.43021C18.0337 9.40623 18.461 9.40624 18.9694 9.40625Z" fill="#F9FBFC"/>
+                    <path d="M10.8889 15.3858C10.1019 15.7118 9.47669 16.337 9.15072 17.1239C9.00938 17.4652 8.95522 17.8157 8.93021 18.1823C8.90623 18.5337 8.90624 18.961 8.90625 19.4694V19.5306C8.90624 20.039 8.90623 20.4663 8.93021 20.8177C8.95522 21.1843 9.00938 21.5348 9.15072 21.8761C9.47669 22.663 10.1019 23.2882 10.8889 23.6142C11.2301 23.7555 11.5806 23.8097 11.9473 23.8347C12.2986 23.8587 12.7259 23.8587 13.2343 23.8587H14.6413V25.2657C14.6413 25.7741 14.6413 26.2014 14.6653 26.5527C14.6903 26.9194 14.7445 27.2699 14.8858 27.6111C15.2118 28.3981 15.837 29.0233 16.6239 29.3493C16.9652 29.4906 17.3157 29.5448 17.6823 29.5698C18.0337 29.5938 18.461 29.5938 18.9694 29.5937H19.0306C19.539 29.5938 19.9663 29.5938 20.3177 29.5698C20.6843 29.5448 21.0348 29.4906 21.3761 29.3493C22.163 29.0233 22.7882 28.3981 23.1142 27.6111C23.2555 27.2699 23.3097 26.9194 23.3347 26.5527C23.3587 26.2014 23.3587 25.7741 23.3587 25.2657V23.8587H24.7657C25.2741 23.8587 25.7014 23.8587 26.0527 23.8347C26.4194 23.8097 26.7699 23.7555 27.1111 23.6142C27.8981 23.2882 28.5233 22.663 28.8493 21.8761C28.9906 21.5348 29.0448 21.1843 29.0698 20.8177C29.0938 20.4663 29.0938 20.039 29.0937 19.5306V19.4694C29.0938 18.961 29.0938 18.5337 29.0698 18.1823C29.0448 17.8157 28.9906 17.4652 28.8493 17.1239C28.5233 16.337 27.8981 15.7118 27.1111 15.3858C26.7699 15.2445 26.4194 15.1903 26.0527 15.1653C25.7014 15.1413 25.2741 15.1413 24.7657 15.1413H23.3587V13.7343C23.3587 13.2259 23.3587 12.7986 23.3347 12.4473C23.3097 12.0806 23.2555 11.7301 23.1142 11.3889C22.7882 10.6019 22.163 9.97669 21.3761 9.65072C21.0348 9.50938 20.6843 9.45522 20.3177 9.43021C19.9663 9.40623 19.539 9.40624 19.0306 9.40625H18.9694C18.461 9.40624 18.0337 9.40623 17.6823 9.43021C17.3157 9.45522 16.9652 9.50938 16.6239 9.65072M10.8889 15.3858L11.24 16.2336M10.8889 15.3858C11.2301 15.2445 11.5806 15.1903 11.9473 15.1653C12.2986 15.1413 12.7259 15.1413 13.2343 15.1413H14.6413V13.7343C14.6413 13.2259 14.6413 12.7986 14.6653 12.4473C14.6903 12.0806 14.7445 11.7301 14.8858 11.3889M14.8858 11.3889L15.7336 11.74M14.8858 11.3889C15.2118 10.6019 15.837 9.97669 16.6239 9.65072M16.6239 9.65072L16.9751 10.4985M17.3262 11.3463C17.4066 11.313 17.5341 11.2798 17.8073 11.2612C18.0887 11.242 18.453 11.2415 19 11.2415C19.547 11.2415 19.9113 11.242 20.1927 11.2612C20.4659 11.2798 20.5934 11.313 20.6737 11.3463C21.011 11.486 21.279 11.7539 21.4187 12.0912C21.4519 12.1715 21.4851 12.299 21.5037 12.5722C21.5229 12.8536 21.5234 13.2179 21.5234 13.7649V15.9488C21.5234 15.9488 21.5215 16.0412 21.5336 16.1315C21.5493 16.2483 21.6014 16.4847 21.8083 16.6917C22.0153 16.8986 22.2517 16.9507 22.3685 16.9664C22.4588 16.9785 22.5512 16.9766 22.5512 16.9766H24.7351C25.2821 16.9766 25.6464 16.9771 25.9278 16.9963C26.201 17.0149 26.3285 17.0481 26.4088 17.0813C26.7461 17.221 27.0141 17.489 27.1537 17.8262C27.187 17.9066 27.2202 18.0341 27.2388 18.3073C27.258 18.5887 27.2585 18.953 27.2585 19.5C27.2585 20.047 27.258 20.4113 27.2388 20.6927C27.2202 20.9659 27.187 21.0934 27.1537 21.1738C27.0141 21.511 26.7461 21.779 26.4088 21.9187C26.3285 21.9519 26.201 21.9851 25.9278 22.0037C25.6464 22.0229 25.2821 22.0234 24.7351 22.0234H22.5512C22.5512 22.0234 22.4588 22.0215 22.3685 22.0336C22.2517 22.0493 22.0153 22.1014 21.8083 22.3083C21.6014 22.5153 21.5493 22.7517 21.5336 22.8685C21.5215 22.9588 21.5234 23.0512 21.5234 23.0512V25.2351C21.5234 25.7821 21.5229 26.1464 21.5037 26.4278C21.4851 26.701 21.4519 26.8285 21.4187 26.9088C21.279 27.2461 21.011 27.5141 20.6738 27.6537C20.5934 27.687 20.4659 27.7202 20.1927 27.7388C19.9113 27.758 19.547 27.7585 19 27.7585C18.453 27.7585 18.0887 27.758 17.8073 27.7388C17.5341 27.7202 17.4066 27.687 17.3262 27.6537C16.989 27.5141 16.721 27.2461 16.5813 26.9088C16.5481 26.8285 16.5149 26.701 16.4963 26.4278C16.4771 26.1464 16.4766 25.7821 16.4766 25.2351V23.0512C16.4766 23.0512 16.4785 22.9588 16.4664 22.8685C16.4507 22.7517 16.3986 22.5153 16.1917 22.3083C15.9847 22.1014 15.7483 22.0493 15.6315 22.0336C15.5412 22.0215 15.4488 22.0234 15.4488 22.0234H13.2649C12.7179 22.0234 12.3536 22.0229 12.0722 22.0037C11.799 21.9851 11.6715 21.9519 11.5912 21.9187C11.2539 21.779 10.986 21.511 10.8463 21.1737C10.813 21.0934 10.7798 20.9659 10.7612 20.6927C10.742 20.4113 10.7415 20.047 10.7415 19.5C10.7415 18.953 10.742 18.5887 10.7612 18.3073C10.7798 18.0341 10.813 17.9066 10.8463 17.8262C10.9859 17.489 11.2539 17.221 11.5912 17.0813C11.6715 17.0481 11.799 17.0149 12.0722 16.9963C12.3536 16.9771 12.7179 16.9766 13.2649 16.9766H15.4488C15.4497 16.9766 15.5416 16.9785 15.6315 16.9664C15.7483 16.9507 15.9847 16.8986 16.1917 16.6917C16.3986 16.4847 16.4507 16.2483 16.4664 16.1315C16.4785 16.0416 16.4766 15.9496 16.4766 15.9488V13.7649C16.4766 13.2179 16.4771 12.8536 16.4963 12.5722C16.5149 12.299 16.5481 12.1715 16.5813 12.0912C16.721 11.7539 16.989 11.486 17.3262 11.3463Z" stroke="#F9FBFC"/>
+                </svg>
+                <i class="fas fa-plus-circle text-2xl"></i>
+                <div>
+                    <h3 class="font-bold">High quality care</h3>
+                    <p class="text-sm opacity-90">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="py-16 mt-20 mb-20 bg-white">
+    <div class="container mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center gap-16">
+            <div class="md:w-1/2 relative">
+                <img src="./img/hero.png" alt="Dr. Matthew Anderson" class="rounded-2xl w-2xl h-2xl">
+                <div class="absolute top-0 -left-10">
+                    <img class="max-w-full" src="./img/plusicons.png" alt="plusicons">
+                </div>
+            </div>
+            <div class="md:w-1/2 space-y-6">
+                <div class="text-[#00BFA5] font-semibold text-2xl">About me</div>
+                <h2 class="text-3xl font-bold text-gray-900 max-w-99">
+                    A dedicated doctor with the core mission to help
+                </h2>
+                <p class="text-[#6C87AE] max-w-120 w-full">
+                    orem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidun.
+                </p>
+                <button class="btn-primary flex items-center mt-6 cursor-pointer">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 bg-[#F2F7FF]">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-center gap-16">
+        <div class="text-left mb-12 space-y-6">
+            <div class="text-[#00BFA5] font-semibold mb-2 text-2xl">Services</div>
+            <h2 class="text-3xl md:text-4xl max-w-100 font-bold text-gray-900 mb-4">
+                Experienced in multiple medical practices
+            </h2>
+            <p class="text-[#6C87AE] max-w-108 mb-6">
+                orem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.
+            </p>
+            <button class="btn-primary flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M6.9 20.6C8.4 21.5 10.2 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.8 2.5 15.5 3.3 17L2.44044 20.306C2.24572 21.0549 2.93892 21.7317 3.68299 21.5191L6.9 20.6Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M16.5 14.8485C16.5 15.0105 16.4639 15.177 16.3873 15.339C16.3107 15.501 16.2116 15.654 16.0809 15.798C15.86 16.041 15.6167 16.2165 15.3418 16.329C15.0714 16.4415 14.7784 16.5 14.4629 16.5C14.0033 16.5 13.512 16.392 12.9937 16.1715C12.4755 15.951 11.9572 15.654 11.4434 15.2805C10.9251 14.9025 10.4339 14.484 9.9652 14.0205C9.501 13.5525 9.08187 13.062 8.70781 12.549C8.33826 12.036 8.04081 11.523 7.82449 11.0145C7.60816 10.5015 7.5 10.011 7.5 9.543C7.5 9.237 7.55408 8.9445 7.66224 8.6745C7.77041 8.4 7.94166 8.148 8.18052 7.923C8.46895 7.6395 8.78443 7.5 9.11793 7.5C9.24412 7.5 9.37031 7.527 9.48297 7.581C9.60015 7.635 9.70381 7.716 9.78493 7.833L10.8305 9.3045C10.9116 9.417 10.9702 9.5205 11.0108 9.6195C11.0513 9.714 11.0739 9.8085 11.0739 9.894C11.0739 10.002 11.0423 10.11 10.9792 10.2135C10.9206 10.317 10.835 10.425 10.7268 10.533L10.3843 10.8885C10.3348 10.938 10.3122 10.9965 10.3122 11.0685C10.3122 11.1045 10.3167 11.136 10.3257 11.172C10.3393 11.208 10.3528 11.235 10.3618 11.262C10.4429 11.4105 10.5826 11.604 10.7809 11.838C10.9837 12.072 11.2 12.3105 11.4344 12.549C11.6778 12.7875 11.9121 13.008 12.151 13.2105C12.3853 13.4085 12.5791 13.5435 12.7323 13.6245C12.7549 13.6335 12.7819 13.647 12.8135 13.6605C12.8495 13.674 12.8856 13.6785 12.9261 13.6785C13.0028 13.6785 13.0613 13.6515 13.1109 13.602L13.4534 13.2645C13.5661 13.152 13.6743 13.0665 13.7779 13.0125C13.8816 12.9495 13.9852 12.918 14.0979 12.918C14.1835 12.918 14.2737 12.936 14.3728 12.9765C14.472 13.017 14.5756 13.0755 14.6883 13.152L16.18 14.2095C16.2972 14.2905 16.3783 14.385 16.4279 14.4975C16.473 14.61 16.5 14.7225 16.5 14.8485Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10"/>
+                </svg>
+                <i class="fas fa-phone-alt mr-2"></i>
+                Book an appointment
+            </button>
+        </div>
+
+        <div class="flex items-center justify-center">
+            <img src="./img/Services.img.png" alt="Medical Illustration" class="max-w-full object-cover">
+        </div>
+    </div>
+</section>
+
+
+<!-- Services Cards Section -->
+<section class="py-16 bg-[#F2F7FF]">
+    <div class="container mx-auto px-4">
+        <!-- Service Cards Grid -->
+        <div class="grid grid-cols-6 md:grid-cols-3 gap-6">
+            <!-- General -->
+            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="flex justify-center mb-4">
+                    <img src="./img/cards/General.png" alt="General" class="w-50 h-50">
+                </div>
+                <h3 class="text-xl font-bold mb-2">General</h3>
+                <p class="text-[#6C87AE] text-sm mb-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit aliquet iTristique id nibh lobortis nunc
+                </p>
+                <button class="btn-primary w-full flex items-center justify-center py-2">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+
+            <!-- Pediatrics -->
+            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="flex justify-center mb-4">
+                    <img src="./img/cards/Pediatrics.png" alt="Pediatrics" class="w-50 h-50">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Pediatrics</h3>
+                <p class="text-[#6C87AE] text-sm mb-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit aliquet iTristique id nibh lobortis nunc
+                </p>
+                <button class="btn-primary w-full flex items-center justify-center py-2">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+
+            <!-- Nutritional -->
+            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="flex justify-center mb-4">
+                    <img src="./img/cards/Nutritional.png" alt="Nutritional" class="w-50 h-50">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Nutritional</h3>
+                <p class="text-[#6C87AE] text-sm mb-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit aliquet iTristique id nibh lobortis nunc
+                </p>
+                <button class="btn-primary w-full flex items-center justify-center py-2">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+
+            <!-- Cardiology -->
+            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="flex justify-center mb-4">
+                    <img src="./img/cards/Cardiology.png" alt="Cardiology" class="w-50 h-50">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Cardiology</h3>
+                <p class="text-[#6C87AE] text-sm mb-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit aliquet iTristique id nibh lobortis nunc
+                </p>
+                <button class="btn-primary w-full flex items-center justify-center py-2">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+
+            <!-- Ophthalmology -->
+            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="flex justify-center mb-4">
+                    <img src="./img/cards/Ophthalmology.png" alt="Ophthalmology" class="w-50 h-50">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Ophthalmology</h3>
+                <p class="text-[#6C87AE] text-sm mb-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit aliquet iTristique id nibh lobortis nunc
+                </p>
+                <button class="btn-primary w-full flex items-center justify-center py-2">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+
+            <!-- Orthopedics -->
+            <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300">
+                <div class="flex justify-center mb-4">
+                    <img src="./img/cards/Orthopedics.png" alt="Orthopedics" class="w-50 h-50">
+                </div>
+                <h3 class="text-xl font-bold mb-2">Orthopedics</h3>
+                <p class="text-[#6C87AE] text-sm mb-4">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit aliquet iTristique id nibh lobortis nunc
+                </p>
+                <button class="btn-primary w-full flex items-center justify-center py-2">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    Book an Appointment
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section class="py-16 bg-[#F9FBFC] text-white">
+    <div class="container mx-auto px-4 ">
+        <div class="text-center mb-8">
+            <div class="text-[#00BFA5] text-2xl font-medium mb-2">Book an appointment</div>
+        </div>
+        <div class="max-w-4xl text-center mx-auto bg-[#1678F2] rounded-3xl p-8 shadow-2xl relative">
+            <div class="absolute -top-14 -left-5">
+                <img src="./img/plus.png">
+            </div>
+            <div class="absolute top-10 -right-13">
+                <img class=" w-20 h-20" src="./img/plus2.png">
+            </div>
+            <div class="absolute bottom-10 -left-10">
+                <img src="./img/plus2.png">
+            </div>
+            <div class="absolute -bottom-17 right-10">
+                <img src="./img/plus3.png">
+            </div>
+
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">
+                Schedule a virtual or presential appointment today
+            </h2>
+            <p class="text-white mb-8 max-w-150 mx-auto">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Egestas egestas viverra turpis habitant eu sociis fermentum felis.
+            </p>
+            <button class="btn-secondary flex items-center mx-auto cursor-pointer gap-2">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M6.9 20.6C8.4 21.5 10.2 22 12 22C17.5 22 22 17.5 22 12C22 6.5 17.5 2 12 2C6.5 2 2 6.5 2 12C2 13.8 2.5 15.5 3.3 17L2.44044 20.306C2.24572 21.0549 2.93892 21.7317 3.68299 21.5191L6.9 20.6Z" stroke="#3A8EF6" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M16.5 14.8485C16.5 15.0105 16.4639 15.177 16.3873 15.339C16.3107 15.501 16.2116 15.654 16.0809 15.798C15.86 16.041 15.6167 16.2165 15.3418 16.329C15.0714 16.4415 14.7784 16.5 14.4629 16.5C14.0033 16.5 13.512 16.392 12.9937 16.1715C12.4755 15.951 11.9572 15.654 11.4434 15.2805C10.9251 14.9025 10.4339 14.484 9.9652 14.0205C9.501 13.5525 9.08187 13.062 8.70781 12.549C8.33826 12.036 8.04081 11.523 7.82449 11.0145C7.60816 10.5015 7.5 10.011 7.5 9.543C7.5 9.237 7.55408 8.9445 7.66224 8.6745C7.77041 8.4 7.94166 8.148 8.18052 7.923C8.46895 7.6395 8.78443 7.5 9.11793 7.5C9.24412 7.5 9.37031 7.527 9.48297 7.581C9.60015 7.635 9.70381 7.716 9.78493 7.833L10.8305 9.3045C10.9116 9.417 10.9702 9.5205 11.0108 9.6195C11.0513 9.714 11.0739 9.8085 11.0739 9.894C11.0739 10.002 11.0423 10.11 10.9792 10.2135C10.9206 10.317 10.835 10.425 10.7268 10.533L10.3843 10.8885C10.3348 10.938 10.3122 10.9965 10.3122 11.0685C10.3122 11.1045 10.3167 11.136 10.3257 11.172C10.3393 11.208 10.3528 11.235 10.3618 11.262C10.4429 11.4105 10.5826 11.604 10.7809 11.838C10.9837 12.072 11.2 12.3105 11.4344 12.549C11.6778 12.7875 11.9121 13.008 12.151 13.2105C12.3853 13.4085 12.5791 13.5435 12.7323 13.6245C12.7549 13.6335 12.7819 13.647 12.8135 13.6605C12.8495 13.674 12.8856 13.6785 12.9261 13.6785C13.0028 13.6785 13.0613 13.6515 13.1109 13.602L13.4534 13.2645C13.5661 13.152 13.6743 13.0665 13.7779 13.0125C13.8816 12.9495 13.9852 12.918 14.0979 12.918C14.1835 12.918 14.2737 12.936 14.3728 12.9765C14.472 13.017 14.5756 13.0755 14.6883 13.152L16.18 14.2095C16.2972 14.2905 16.3783 14.385 16.4279 14.4975C16.473 14.61 16.5 14.7225 16.5 14.8485Z" stroke="#3A8EF6" stroke-width="1.5" stroke-miterlimit="10"/>
+                </svg>
+                Book an appointment
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Section -->
+<section class="py-16 bg-[#F9FBFC]">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-8">
+            <div class="text-[#00BFA5] font-semibold mb-2 text-2xl">Why Dr. Matthew Anderson?</div>
+        </div>
+
+        <!-- Video Frame (Top) -->
+        <div class="flex justify-center mb-8">
+            <div class="relative rounded-2xl overflow-hidden shadow-xl w-full max-w-4xl">
+                <img src="./img/Choose-img.png" alt="Doctor Consulting" class="w-full h-auto object-cover">
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="bg-blue-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 64 64" fill="none">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M12.3888 5.6596C13.245 5.19216 14.2881 5.22952 15.1087 5.75702L52.442 29.757C53.2053 30.2477 53.6667 31.0928 53.6667 32.0002C53.6667 32.9075 53.2053 33.7526 52.442 34.2433L15.1087 58.2433C14.2881 58.7708 13.245 58.8082 12.3888 58.3407C11.5326 57.8733 11 56.9756 11 56.0002V8.00016C11 7.02468 11.5326 6.12704 12.3888 5.6596ZM16.3333 12.8846V51.1157L46.0686 32.0002L16.3333 12.8846Z" fill="#F9FBFC"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content (Bottom) -->
+        <div class="max-w-4xl mx-auto text-center space-y-6">
+            <h2 class="text-3xl font-bold text-gray-900">
+                A dedicated doctor with the core mission to help
+            </h2>
+            <p class="text-[#6C87AE] leading-relaxed">
+                orem ipsum dolor sit amet, consectetur adipiscing elit. Quam proin nibh cursus at sed sagittis amet, sed. Tristique id nibh lobortis nunc elementum. Tellus quam mauris aenean turpis vulputate sodales nullam lobortis. Vulputate tortor tincidun.
+            </p>
+
+            <!-- Features (3 Buttons) -->
+            <div class="flex flex-col md:flex-row gap-4 justify-center mt-6">
+                <div class="bg-blue-500 text-white py-4 px-7 rounded-2xl flex items-start space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M18.9997 4.75016C11.1296 4.75016 4.74967 11.1301 4.74967 19.0002C4.74967 26.8702 11.1296 33.2502 18.9997 33.2502C26.8697 33.2502 33.2497 26.8702 33.2497 19.0002C33.2497 11.1301 26.8697 4.75016 18.9997 4.75016ZM1.58301 19.0002C1.58301 9.3812 9.38071 1.5835 18.9997 1.5835C28.6186 1.5835 36.4163 9.3812 36.4163 19.0002C36.4163 28.6191 28.6186 36.4168 18.9997 36.4168C9.38071 36.4168 1.58301 28.6191 1.58301 19.0002Z" fill="white"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M19.0003 7.9165C19.8748 7.9165 20.5837 8.62539 20.5837 9.49984V18.0213L26.0417 20.7503C26.8239 21.1414 27.1409 22.0925 26.7498 22.8746C26.3588 23.6567 25.4077 23.9737 24.6256 23.5827L18.2922 20.416C17.7558 20.1478 17.417 19.5996 17.417 18.9998V9.49984C17.417 8.62539 18.1259 7.9165 19.0003 7.9165Z" fill="white"/>
+                    </svg>
+                    <div>
+                        <h3 class="font-bold py-1">+15 years of experience</h3>
+                    </div>
+                </div>
+                <div class="bg-blue-500 text-white py-4 px-7 rounded-2xl flex items-start space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M24.7994 5.97454C21.9926 4.72387 18.8566 4.41404 15.8592 5.09125C12.8619 5.76846 10.1638 7.39644 8.16723 9.73237C6.1707 12.0683 4.98275 14.987 4.78057 18.0533C4.57838 21.1195 5.37278 24.169 7.0453 26.7469C8.71781 29.3247 11.1788 31.2929 14.0613 32.3578C16.9438 33.4227 20.0933 33.5274 23.0401 32.6561C25.9869 31.7848 28.5731 29.9843 30.413 27.5231C32.2529 25.062 33.2479 22.0719 33.2497 18.999V17.5433C33.2497 16.6688 33.9586 15.9599 34.833 15.9599C35.7075 15.9599 36.4164 16.6688 36.4164 17.5433V18.9999C36.4142 22.7557 35.198 26.4111 32.9493 29.4192C30.7005 32.4273 27.5396 34.6279 23.9379 35.6928C20.3363 36.7577 16.4869 36.6298 12.9639 35.3283C9.44085 34.0267 6.43295 31.6211 4.38876 28.4704C2.34458 25.3197 1.37364 21.5926 1.62076 17.8449C1.86788 14.0973 3.31981 10.53 5.76001 7.67492C8.20021 4.81989 11.4979 2.83015 15.1614 2.00244C18.8248 1.17474 22.6576 1.55342 26.0883 3.08202C26.887 3.43792 27.246 4.37395 26.8901 5.1727C26.5342 5.97145 25.5982 6.33045 24.7994 5.97454Z" fill="white"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M35.9527 5.21319C36.5713 5.83121 36.5718 6.83372 35.9538 7.45236L20.1205 23.3015C19.8236 23.5987 19.4208 23.7657 19.0007 23.7658C18.5807 23.7659 18.1778 23.5991 17.8807 23.3021L13.1307 18.5521C12.5124 17.9338 12.5124 16.9312 13.1307 16.3129C13.7491 15.6946 14.7516 15.6946 15.3699 16.3129L18.9998 19.9428L33.7135 5.21431C34.3315 4.59567 35.334 4.59517 35.9527 5.21319Z" fill="white"/>
+                    </svg>
+                    <div>
+                        <h3 class="font-bold py-1">Urgent 24 hour service</h3>
+                    </div>
+                </div>
+                <div class="bg-blue-500 text-white py-4 px-7 rounded-2xl flex items-start space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="38" height="38" viewBox="0 0 38 38" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M18.9062 2.34063C9.24903 2.34063 2.34063 9.24903 2.34063 18.9062C2.34063 28.5635 9.24903 35.4719 18.9062 35.4719C28.5635 35.4719 35.4719 28.5635 35.4719 18.9062C35.4719 9.24903 28.5635 2.34063 18.9062 2.34063ZM0.5 18.9062C0.5 8.23248 8.23248 0.5 18.9062 0.5C29.58 0.5 37.3125 8.23248 37.3125 18.9062C37.3125 29.58 29.58 37.3125 18.9062 37.3125C8.23248 37.3125 0.5 29.58 0.5 18.9062Z" fill="white" stroke="white"/>
+                        <path fill-rule="evenodd" clip-rule="evenodd" d="M17.7135 10.6674C17.4403 10.6861 17.3128 10.7192 17.2325 10.7525C16.8952 10.8922 16.6273 11.1602 16.4876 11.4974C16.4543 11.5778 16.4212 11.7052 16.4025 11.9784C16.3833 12.2599 16.3828 12.6242 16.3828 13.1712V15.3551C16.3828 15.3559 16.3847 15.4478 16.3726 15.5378C16.3569 15.6545 16.3049 15.891 16.0979 16.0979C15.891 16.3049 15.6545 16.3569 15.5378 16.3726C15.4478 16.3847 15.3559 16.3828 15.3551 16.3828H13.1712C12.6242 16.3828 12.2599 16.3833 11.9784 16.4025C11.7052 16.4212 11.5778 16.4543 11.4974 16.4876C11.1602 16.6273 10.8922 16.8952 10.7525 17.2325C10.7192 17.3128 10.6861 17.4403 10.6674 17.7135C10.6482 17.995 10.6477 18.3593 10.6477 18.9062C10.6477 19.4532 10.6482 19.8175 10.6674 20.099C10.6861 20.3722 10.7192 20.4997 10.7525 20.58C10.8922 20.9173 11.1602 21.1852 11.4974 21.3249C11.5778 21.3582 11.7052 21.3913 11.9784 21.41C12.2599 21.4292 12.6242 21.4297 13.1712 21.4297H15.3551C15.3551 21.4297 15.4474 21.4277 15.5378 21.4399C15.6545 21.4556 15.891 21.5076 16.0979 21.7146C16.3049 21.9215 16.3569 22.158 16.3726 22.2747C16.3848 22.3651 16.3828 22.4574 16.3828 22.4574V24.6413C16.3828 25.1883 16.3833 25.5526 16.4025 25.8341C16.4212 26.1073 16.4543 26.2347 16.4876 26.3151C16.6273 26.6523 16.8952 26.9203 17.2325 27.06C17.3128 27.0933 17.4403 27.1264 17.7135 27.1451C17.995 27.1643 18.3593 27.1648 18.9062 27.1648C19.4532 27.1648 19.8175 27.1643 20.099 27.1451C20.3722 27.1264 20.4997 27.0933 20.58 27.06C20.9173 26.9203 21.1852 26.6523 21.3249 26.3151C21.3582 26.2347 21.3913 26.1073 21.41 25.8341C21.4292 25.5526 21.4297 25.1883 21.4297 24.6413V22.4574C21.4297 22.4574 21.4277 22.3651 21.4399 22.2747C21.4556 22.158 21.5076 21.9215 21.7146 21.7146C21.9215 21.5076 22.158 21.4556 22.2747 21.4399C22.3651 21.4277 22.4574 21.4297 22.4574 21.4297H24.6413C25.1883 21.4297 25.5526 21.4292 25.8341 21.41C26.1073 21.3913 26.2347 21.3582 26.3151 21.3249C26.6523 21.1852 26.9203 20.9173 27.06 20.58C27.0933 20.4997 27.1264 20.3722 27.1451 20.099C27.1643 19.8175 27.1648 19.4532 27.1648 18.9062C27.1648 18.3593 27.1643 17.995 27.1451 17.7135C27.1264 17.4403 27.0933 17.3128 27.06 17.2325C26.9203 16.8952 26.6523 16.6273 26.3151 16.4876C26.2347 16.4543 26.1073 16.4212 25.8341 16.4025C25.5526 16.3833 25.1883 16.3828 24.6413 16.3828H22.4574C22.4574 16.3828 22.3651 16.3848 22.2747 16.3726C22.158 16.3569 21.9215 16.3049 21.7146 16.0979C21.5076 15.891 21.4556 15.6545 21.4399 15.5378C21.4277 15.4474 21.4297 15.3551 21.4297 15.3551V13.1712C21.4297 12.6242 21.4292 12.2599 21.41 11.9784C21.3913 11.7052 21.3582 11.5778 21.3249 11.4974C21.1852 11.1602 20.9173 10.8922 20.58 10.7525C20.4997 10.7192 20.3722 10.6861 20.099 10.6674C19.8175 10.6482 19.4532 10.6477 18.9062 10.6477C18.3593 10.6477 17.995 10.6482 17.7135 10.6674ZM18.8757 8.8125H18.9368C19.4452 8.81249 19.8725 8.81248 20.2239 8.83646C20.5905 8.86147 20.9411 8.91563 21.2823 9.05697C22.0693 9.38294 22.6945 10.0082 23.0204 10.7951C23.1618 11.1363 23.2159 11.4869 23.241 11.8535C23.2649 12.2049 23.2649 12.6322 23.2649 13.1406V14.5476H24.6719C25.1803 14.5476 25.6076 14.5476 25.959 14.5715C26.3256 14.5966 26.6762 14.6507 27.0174 14.7921C27.8043 15.118 28.4296 15.7432 28.7555 16.5302C28.8969 16.8714 28.951 17.222 28.976 17.5886C29 17.94 29 18.3673 29 18.8757V18.9368C29 19.4452 29 19.8725 28.976 20.2239C28.951 20.5905 28.8969 20.9411 28.7555 21.2823C28.4296 22.0693 27.8043 22.6945 27.0174 23.0204C26.6762 23.1618 26.3256 23.2159 25.959 23.241C25.6076 23.2649 25.1803 23.2649 24.6719 23.2649H23.2649V24.6719C23.2649 25.1803 23.2649 25.6076 23.241 25.959C23.2159 26.3256 23.1618 26.6762 23.0204 27.0174C22.6945 27.8043 22.0693 28.4296 21.2823 28.7555C20.9411 28.8969 20.5905 28.951 20.2239 28.976C19.8725 29 19.4452 29 18.9368 29H18.8757C18.3673 29 17.94 29 17.5886 28.976C17.222 28.951 16.8714 28.8969 16.5302 28.7555C15.7432 28.4296 15.118 27.8043 14.7921 27.0174C14.6507 26.6762 14.5966 26.3256 14.5715 25.959C14.5476 25.6076 14.5476 25.1803 14.5476 24.6719V23.2649H13.1406C12.6322 23.2649 12.2049 23.2649 11.8535 23.241C11.4869 23.2159 11.1363 23.1618 10.7951 23.0204C10.0082 22.6945 9.38294 22.0693 9.05697 21.2823C8.91563 20.9411 8.86147 20.5905 8.83646 20.2239C8.81248 19.8725 8.81249 19.4452 8.8125 18.9368V18.8757C8.81249 18.3673 8.81248 17.94 8.83646 17.5886C8.86147 17.222 8.91563 16.8714 9.05697 16.5302C9.38294 15.7432 10.0082 15.118 10.7951 14.7921C11.1363 14.6507 11.4869 14.5966 11.8535 14.5715C12.2049 14.5476 12.6322 14.5476 13.1406 14.5476H14.5476V13.1406C14.5476 12.6322 14.5476 12.2049 14.5715 11.8535C14.5966 11.4869 14.6507 11.1363 14.7921 10.7951C15.118 10.0082 15.7432 9.38294 16.5302 9.05697C16.8714 8.91563 17.222 8.86147 17.5886 8.83646C17.94 8.81248 18.3673 8.81249 18.8757 8.8125Z" fill="white"/>
+                        <path d="M10.7951 14.7921C10.0082 15.118 9.38294 15.7432 9.05697 16.5302C8.91563 16.8714 8.86147 17.222 8.83646 17.5886C8.81248 17.94 8.81249 18.3673 8.8125 18.8757V18.9368C8.81249 19.4452 8.81248 19.8725 8.83646 20.2239C8.86147 20.5905 8.91563 20.9411 9.05697 21.2823C9.38294 22.0693 10.0082 22.6945 10.7951 23.0204C11.1363 23.1618 11.4869 23.2159 11.8535 23.241C12.2049 23.2649 12.6322 23.2649 13.1406 23.2649H14.5476V24.6719C14.5476 25.1803 14.5476 25.6076 14.5715 25.959C14.5966 26.3256 14.6507 26.6762 14.7921 27.0174C15.118 27.8043 15.7432 28.4296 16.5302 28.7555C16.8714 28.8969 17.222 28.951 17.5886 28.976C17.94 29 18.3673 29 18.8757 29H18.9368C19.4452 29 19.8725 29 20.2239 28.976C20.5905 28.951 20.9411 28.8969 21.2823 28.7555C22.0693 28.4296 22.6945 27.8043 23.0204 27.0174C23.1618 26.6762 23.2159 26.3256 23.241 25.959C23.2649 25.6076 23.2649 25.1803 23.2649 24.6719V23.2649H24.6719C25.1803 23.2649 25.6076 23.2649 25.959 23.241C26.3256 23.2159 26.6762 23.1618 27.0174 23.0204C27.8043 22.6945 28.4296 22.0693 28.7555 21.2823C28.8969 20.9411 28.951 20.5905 28.976 20.2239C29 19.8725 29 19.4452 29 18.9368V18.8757C29 18.3673 29 17.94 28.976 17.5886C28.951 17.222 28.8969 16.8714 28.7555 16.5302C28.4296 15.7432 27.8043 15.118 27.0174 14.7921C26.6762 14.6507 26.3256 14.5966 25.959 14.5715C25.6076 14.5476 25.1803 14.5476 24.6719 14.5476H23.2649V13.1406C23.2649 12.6322 23.2649 12.2049 23.241 11.8535C23.2159 11.4869 23.1618 11.1363 23.0204 10.7951C22.6945 10.0082 22.0693 9.38294 21.2823 9.05697C20.9411 8.91563 20.5905 8.86147 20.2239 8.83646C19.8725 8.81248 19.4452 8.81249 18.9368 8.8125H18.8757C18.3673 8.81249 17.94 8.81248 17.5886 8.83646C17.222 8.86147 16.8714 8.91563 16.5302 9.05697M10.7951 14.7921L11.1463 15.6398M10.7951 14.7921C11.1363 14.6507 11.4869 14.5966 11.8535 14.5715C12.2049 14.5476 12.6322 14.5476 13.1406 14.5476H14.5476V13.1406C14.5476 12.6322 14.5476 12.2049 14.5715 11.8535C14.5966 11.4869 14.6507 11.1363 14.7921 10.7951M14.7921 10.7951L15.6398 11.1463M14.7921 10.7951C15.118 10.0082 15.7432 9.38294 16.5302 9.05697M16.5302 9.05697L16.8813 9.90474M17.2325 10.7525C17.3128 10.7192 17.4403 10.6861 17.7135 10.6674C17.995 10.6482 18.3593 10.6477 18.9063 10.6477C19.4532 10.6477 19.8175 10.6482 20.099 10.6674C20.3722 10.6861 20.4997 10.7192 20.58 10.7525C20.9173 10.8922 21.1852 11.1602 21.3249 11.4974C21.3582 11.5778 21.3913 11.7052 21.41 11.9784C21.4292 12.2599 21.4297 12.6242 21.4297 13.1712V15.3551C21.4297 15.3551 21.4277 15.4474 21.4399 15.5378C21.4556 15.6545 21.5076 15.891 21.7146 16.0979C21.9215 16.3049 22.158 16.3569 22.2747 16.3726C22.3651 16.3848 22.4574 16.3828 22.4574 16.3828H24.6413C25.1883 16.3828 25.5526 16.3833 25.8341 16.4025C26.1073 16.4212 26.2347 16.4543 26.3151 16.4876C26.6523 16.6273 26.9203 16.8952 27.06 17.2325C27.0933 17.3128 27.1264 17.4403 27.1451 17.7135C27.1643 17.995 27.1648 18.3593 27.1648 18.9063C27.1648 19.4532 27.1643 19.8175 27.1451 20.099C27.1264 20.3722 27.0933 20.4997 27.06 20.58C26.9203 20.9173 26.6523 21.1852 26.3151 21.3249C26.2347 21.3582 26.1073 21.3913 25.8341 21.41C25.5526 21.4292 25.1883 21.4297 24.6413 21.4297H22.4574C22.4574 21.4297 22.3651 21.4277 22.2747 21.4399C22.158 21.4556 21.9215 21.5076 21.7146 21.7146C21.5076 21.9215 21.4556 22.158 21.4399 22.2747C21.4277 22.3651 21.4297 22.4574 21.4297 22.4574V24.6413C21.4297 25.1883 21.4292 25.5526 21.41 25.8341C21.3913 26.1073 21.3582 26.2347 21.3249 26.3151C21.1852 26.6523 20.9173 26.9203 20.58 27.06C20.4997 27.0933 20.3722 27.1264 20.099 27.1451C19.8175 27.1643 19.4532 27.1648 18.9063 27.1648C18.3593 27.1648 17.995 27.1643 17.7135 27.1451C17.4403 27.1264 17.3128 27.0933 17.2325 27.06C16.8952 26.9203 16.6273 26.6523 16.4876 26.3151C16.4543 26.2347 16.4212 26.1073 16.4025 25.8341C16.3833 25.5526 16.3828 25.1883 16.3828 24.6413V22.4574C16.3828 22.4574 16.3848 22.3651 16.3726 22.2747C16.3569 22.158 16.3049 21.9215 16.0979 21.7146C15.891 21.5076 15.6545 21.4556 15.5378 21.4399C15.4474 21.4277 15.3551 21.4297 15.3551 21.4297H13.1712C12.6242 21.4297 12.2599 21.4292 11.9784 21.41C11.7052 21.3913 11.5778 21.3582 11.4974 21.3249C11.1602 21.1852 10.8922 20.9173 10.7525 20.58C10.7192 20.4997 10.6861 20.3722 10.6674 20.099C10.6482 19.8175 10.6477 19.4532 10.6477 18.9063C10.6477 18.3593 10.6482 17.995 10.6674 17.7135C10.6861 17.4403 10.7192 17.3128 10.7525 17.2325C10.8922 16.8952 11.1602 16.6273 11.4974 16.4876C11.5778 16.4543 11.7052 16.4212 11.9784 16.4025C12.2599 16.3833 12.6242 16.3828 13.1712 16.3828H15.3551C15.3559 16.3828 15.4478 16.3847 15.5378 16.3726C15.6545 16.3569 15.891 16.3049 16.0979 16.0979C16.3049 15.891 16.3569 15.6545 16.3726 15.5378C16.3847 15.4478 16.3828 15.3559 16.3828 15.3551V13.1712C16.3828 12.6242 16.3833 12.2599 16.4025 11.9784C16.4212 11.7052 16.4543 11.5778 16.4876 11.4974C16.6273 11.1602 16.8952 10.8922 17.2325 10.7525Z" stroke="white"/>
+                    </svg>
+                    <div>
+                        <h3 class="font-bold py-1">High quality care</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4 max-w-150 mx-auto">
+                What our great customers say about Dr. Matthew Anderson
+            </h2>
+            <p class="text-[#6C87AE] max-w-2xl max-w-150 mx-auto">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+            </p>
+        </div>
+
+        <!-- Testimonials Carousel -->
+        <div class="relative">
+            <!-- Arrow Left -->
+            <button class="absolute left-0 top-1/2 transform -translate-y-1/2 -translate-x-4  hover:bg-gray-100 rounded-full transition-colors z-10 ">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <g filter="url(#filter0_dd_2219_18707)">
+                        <path d="M30 36L18 24L30 12" stroke="#031432" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <defs>
+                        <filter id="filter0_dd_2219_18707" x="-4" y="-3" width="56" height="56" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_2219_18707"/>
+                            <feOffset dy="1"/>
+                            <feGaussianBlur stdDeviation="1.5"/>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2219_18707"/>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                            <feOffset dy="1"/>
+                            <feGaussianBlur stdDeviation="1"/>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+                            <feBlend mode="normal" in2="effect1_dropShadow_2219_18707" result="effect2_dropShadow_2219_18707"/>
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_2219_18707" result="shape"/>
+                        </filter>
+                    </defs>
+                </svg>
+            </button>
+
+            <!-- Testimonials Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-7xl mx-auto">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-4xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <p class="text-gray-700 mb-4 leading-relaxed italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    </p>
+                    <div class="flex items-center">
+                        <img src="./img/avatar/avatar.svg" alt="Samy White" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-bold text-[#00BFA5]">Samy White</div>
+                            <div class="text-xs text-gray-500">Cardiology Patient</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-4xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <p class="text-gray-700 mb-4 leading-relaxed italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    </p>
+                    <div class="flex items-center">
+                        <img src="./img/avatar/avatar2.svg" alt="Arthur Northon" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-bold text-[#00BFA5]">Arthur Northon</div>
+                            <div class="text-xs text-gray-500">Nutrition Patient</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-4xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <p class="text-gray-700 mb-4 leading-relaxed italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    </p>
+                    <div class="flex items-center">
+                        <img src="./img/avatar/avatar3.svg" alt="Kevin Smith" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-bold text-[#00BFA5]">Kevin Smith</div>
+                            <div class="text-xs text-gray-500">Orthopedics Patient</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 -->
+                <div class="bg-white rounded-4xl p-6 shadow-md hover:shadow-lg transition-shadow duration-300">
+                    <p class="text-gray-700 mb-4 leading-relaxed italic">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore
+                    </p>
+                    <div class="flex items-center">
+                        <img src="./img/avatar/avatar4.svg" alt="Amanda Jackson" class="w-10 h-10 rounded-full mr-3">
+                        <div>
+                            <div class="font-bold text-[#00BFA5]">Amanda Jackson</div>
+                            <div class="text-xs text-gray-500">Ophthalmology Patient</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Arrow Right -->
+            <button class="absolute right-0 top-1/2 transform -translate-y-1/2 translate-x-4 p-3  hover:bg-gray-100 rounded-full transition-colors z-10">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <g filter="url(#filter0_dd_2219_18709)">
+                        <path d="M18 36L30 24L18 12" stroke="#031432" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                    <defs>
+                        <filter id="filter0_dd_2219_18709" x="-4" y="-3" width="56" height="56" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                            <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                            <feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_2219_18709"/>
+                            <feOffset dy="1"/>
+                            <feGaussianBlur stdDeviation="1.5"/>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0"/>
+                            <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_2219_18709"/>
+                            <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                            <feOffset dy="1"/>
+                            <feGaussianBlur stdDeviation="1"/>
+                            <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.3 0"/>
+                            <feBlend mode="normal" in2="effect1_dropShadow_2219_18709" result="effect2_dropShadow_2219_18709"/>
+                            <feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_2219_18709" result="shape"/>
+                        </filter>
+                    </defs>
+                </svg>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-blue-600 text-white py-12">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <div class="flex items-center space-x-1 mb-4">
+                    <img src="./img/logo.svg" alt="logo">
+                </div>
+                <p class="text-white font-light mb-4 italic">
+                    8 W. South St.Buford, GA 30518<br>
+                    5Briarwood LaneVienna, VA 22180 RER
+                </p>
+                <div class="flex space-x-4 gap-4">
+                    <a href="#" class="text-white hover:text-blue-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M22.667 26.6668H9.33366C5.33366 26.6668 2.66699 24.0002 2.66699 20.0002V12.0002C2.66699 8.00016 5.33366 5.3335 9.33366 5.3335H22.667C26.667 5.3335 29.3337 8.00016 29.3337 12.0002V20.0002C29.3337 24.0002 26.667 26.6668 22.667 26.6668Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M15.1998 12.6669L18.5331 14.6669C19.7331 15.4669 19.7331 16.6669 18.5331 17.4669L15.1998 19.4669C13.8665 20.2669 12.7998 19.6002 12.7998 18.1336V14.1336C12.7998 12.4002 13.8665 11.8669 15.1998 12.6669Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-white hover:text-blue-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M18.6667 12.4V16.2667H22.1333C22.4 16.2667 22.5333 16.5333 22.5333 16.8L22 19.3333C22 19.4667 21.7333 19.6 21.6 19.6H18.6667V29.3333H14.6667V19.7333H12.4C12.1333 19.7333 12 19.6 12 19.3333V16.8C12 16.5333 12.1333 16.4 12.4 16.4H14.6667V12C14.6667 9.73333 16.4 8 18.6667 8H22.2667C22.5333 8 22.6667 8.13333 22.6667 8.4V11.6C22.6667 11.8667 22.5333 12 22.2667 12H19.0667C18.8 12 18.6667 12.1333 18.6667 12.4Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round"/>
+                            <path d="M20.0003 29.3332H12.0003C5.33366 29.3332 2.66699 26.6665 2.66699 19.9998V11.9998C2.66699 5.33317 5.33366 2.6665 12.0003 2.6665H20.0003C26.667 2.6665 29.3337 5.33317 29.3337 11.9998V19.9998C29.3337 26.6665 26.667 29.3332 20.0003 29.3332Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="text-white hover:text-blue-200">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M9.20033 27.4665C11.2003 28.6665 13.6003 29.3332 16.0003 29.3332C23.3337 29.3332 29.3337 23.3332 29.3337 15.9998C29.3337 8.6665 23.3337 2.6665 16.0003 2.6665C8.66699 2.6665 2.66699 8.6665 2.66699 15.9998C2.66699 18.3998 3.33366 20.6665 4.40033 22.6665L3.10743 27.6392C2.91271 28.3881 3.60592 29.0649 4.34998 28.8523L9.20033 27.4665Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 19.798C22 20.014 21.9519 20.236 21.8498 20.452C21.7476 20.668 21.6154 20.872 21.4412 21.064C21.1467 21.388 20.8222 21.622 20.4557 21.772C20.0951 21.922 19.7046 22 19.2839 22C18.671 22 18.016 21.856 17.325 21.562C16.634 21.268 15.9429 20.872 15.2579 20.374C14.5669 19.87 13.9119 19.312 13.2869 18.694C12.668 18.07 12.1092 17.416 11.6104 16.732C11.1177 16.048 10.7211 15.364 10.4326 14.686C10.1442 14.002 10 13.348 10 12.724C10 12.316 10.0721 11.926 10.2163 11.566C10.3605 11.2 10.5889 10.864 10.9074 10.564C11.2919 10.186 11.7126 10 12.1572 10C12.3255 10 12.4937 10.036 12.644 10.108C12.8002 10.18 12.9384 10.288 13.0466 10.444L14.4407 12.406C14.5488 12.556 14.6269 12.694 14.681 12.826C14.7351 12.952 14.7651 13.078 14.7651 13.192C14.7651 13.336 14.7231 13.48 14.639 13.618C14.5608 13.756 14.4467 13.9 14.3025 14.044L13.8458 14.518C13.7797 14.584 13.7496 14.662 13.7496 14.758C13.7496 14.806 13.7556 14.848 13.7677 14.896C13.7857 14.944 13.8037 14.98 13.8157 15.016C13.9239 15.214 14.1102 15.472 14.3746 15.784C14.645 16.096 14.9334 16.414 15.2459 16.732C15.5704 17.05 15.8828 17.344 16.2013 17.614C16.5138 17.878 16.7722 18.058 16.9765 18.166C17.0065 18.178 17.0426 18.196 17.0846 18.214C17.1327 18.232 17.1808 18.238 17.2349 18.238C17.337 18.238 17.4151 18.202 17.4812 18.136L17.9379 17.686C18.0881 17.536 18.2323 17.422 18.3706 17.35C18.5088 17.266 18.647 17.224 18.7972 17.224C18.9114 17.224 19.0315 17.248 19.1637 17.302C19.2959 17.356 19.4342 17.434 19.5844 17.536L21.5734 18.946C21.7296 19.054 21.8378 19.18 21.9039 19.33C21.9639 19.48 22 19.63 22 19.798Z" stroke="white" stroke-width="1.5" stroke-miterlimit="10"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Company Info</h3>
+                <ul class="space-y-2 text-blue-200">
+                    <li><a href="#" class="hover:text-white">About</a></li>
+                    <li><a href="#" class="hover:text-white">Services</a></li>
+                    <li><a href="#" class="hover:text-white">Blog</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Book Now</h3>
+                <ul class="space-y-2 text-blue-200">
+                    <li><a href="#" class="hover:text-white">Appointment</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3 class="font-bold text-lg mb-4">Contact</h3>
+                <ul class="space-y-2 text-blue-200">
+                    <li>+1 123456789</li>
+                    <li>remmcal@mail.com</li>
+                    <li>Phone: +1 12345678</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="border-t border-blue-500 mt-8 pt-8 text-center text-blue-200 text-sm">
+            © Doctor all rights 2023 - Designed by remmcal
+        </div>
+    </div>
+</footer>
+</body>
+</html>
